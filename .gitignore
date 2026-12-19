@@ -1,0 +1,10 @@
+# Runtime action log generated during server calls and tests
+actions_log.jsonl
+
+# Node & OS artifacts
+node_modules/
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
